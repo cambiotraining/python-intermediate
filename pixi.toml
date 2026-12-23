@@ -1,0 +1,15 @@
+[workspace]
+authors = ["Kavi_Shah <khs37@cam.ac.uk>"]
+channels = ["conda-forge"]
+name = "python-intermediate"
+platforms = ["osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.14.*"
+numpy = ">=2.5.5,<3"
+matplotlib = ">=3.11.2,<4"
+quarto = ">=1.11.9,<2"
+jupyter = ">=1.1.1,<2"

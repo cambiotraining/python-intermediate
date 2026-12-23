@@ -30,3 +30,6 @@ _site
 # Pixi Environments
 .pixi/*
 !.pixi/config.toml
+# pixi environments
+.pixi/*
+!.pixi/config.toml
