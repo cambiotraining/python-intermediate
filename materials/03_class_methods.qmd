@@ -14,7 +14,7 @@ title: Class Methods
 Methods are functions defined inside a class. They describe what an object can do and typically operate on the object’s internal data (its attributes).
 
 see the following example: 
-```
+```{python}
 class Dog:
     def __init__(self, name):
         self.name = name

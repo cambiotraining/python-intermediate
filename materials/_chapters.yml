@@ -3,3 +3,8 @@ book:
     - part: "Section title"
       chapters:
         - materials/00-template.md
+        - materials/01_OOP.qmd
+        - materials/02_classes_and-attributes.qmd
+        - materials/03_class_methods.qmd
+        - materials/04_class_inheritance.qmd
+        - materials/05_OOP_exercise.qmd
