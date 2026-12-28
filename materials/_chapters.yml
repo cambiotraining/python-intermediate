@@ -8,3 +8,4 @@ book:
         - materials/03_class_methods.qmd
         - materials/04_class_inheritance.qmd
         - materials/05_OOP_exercise.qmd
+        - materials/06_overview_and_game_exercise.qmd

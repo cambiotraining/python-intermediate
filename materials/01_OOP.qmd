@@ -15,7 +15,7 @@ In Python, you likely have already worked with **objects** when calling function
 
 Examples you may have seen are:
 
-```{Python}
+```{python}
 # Appending to lists
 my_list = [1, 2, 3]
 my_list.append(4)
@@ -26,13 +26,15 @@ text = text.upper()
 ```
 In these examples, `my_list` and `text` are objects, and `append()` and `upper()` are methods - functions that belong to those objects.
 
-**Object-Oriented Programming (OOP) is the programming approach that explains how objects are created and how data and behavior are grouped together.**
+**Object-Oriented Programming (OOP)** is the programming approach that explains how objects are created and how data and behavior are grouped together.
 
-::: {.callout-note}
-#### A No Code example demonstrating OOP
+
+<!--::: {.callout-note}-->
+## A simple way of thinking about OOP
 
 Imagine you have some different animal characters, each with different attributes like size, sound as well as a function greeting. 
-You can reate a table to organise this information. 
+
+You can create a table to organise this information: 
 
 ```{python}
 #| echo: false
@@ -77,7 +79,7 @@ snake = """
 ```{python}
 #| echo: true
 #| code-fold: true
-#| code-summary: "Show the class code"
+#| code-summary: "code"
 class Animal:
     """What every animal has in common."""
 
@@ -95,7 +97,7 @@ class Animal:
 
 
 animals = [
-    Animal(name="Dog", picture=dog, sound="wow", size="large"),
+    Animal(name="Dog", picture=dog, sound="woof", size="large"),
     Animal(name="Cat", picture=cat, sound="meow", size="medium"),
     Animal(name="Snake", picture=snake, sound="hiss", size="long"),
 ]
@@ -148,83 +150,103 @@ for y in [12.3, 14.1, 15.9, 17.7]:
 plt.show()
 ```
 
-The table above shows a set of animals (columns), and their values for different attributes and outputs (rows). 
-For example, the Dog, has the sound attribute "woof", and the greeting response "Woof! Nice to meet you".
+The table above shows a set of animals (columns), and their values for different attributes and outputs (rows). For example, the Dog, has the sound attribute "woof", and the greeting response "Woof! Nice to meet you".
 
 In the OOP paradigm, you can create an animal object template (```class``` in python), which has template attributes and methods. 
+
 Each different animal uses that template to create an instance which owns its own attributes and methods.
-This represents **ownership/control along the columns of the table**. 
+In this way the **OOP** approach represents **ownership/control along the columns** of the table. 
+
 You could add another animal (column) just by adding another object - and it would greet you using its own sound attribute.
 While adding another animal is easy, to add a new attribute (row) which is unique for each animal, you would have to modify each animal.
 
-Though an oversimplification, a good way of thinking of the contrast with a functional style, is that a in the functional paradigm, you might keep control along the rows. 
+Though an oversimplification, a good way of thinking of the contrast with a functional style, is that in the **functional paradigm** you might keep **control along the rows**. 
 Imagine adding another animal. To get the greeting correct, you might have an if statement, to check which animal it is and respond appropriately:
 
 ```{python}
 def greeting(animal):
+    """
+    function which takes the animal name and returns correct greeting based on the sound each animal makes
+
+    Inputs:
+        animal (str): The name of the animal.
+
+    Outputs:
+        greeting (str): A greeting message.
+
+    Note: some would argue this is more of a procedural style, rather than functional
+          it is only for illustrative purposes
+    """
 
     if animal == "dog":
         sound = "woof"
 
     elif animal == "cat":
-        sound == "Meow"
+        sound = "Meow"
 
     elif animal == "snake":
-        sound == "Hiss"
+        sound = "Hiss"
 
     # extra animal - horse added
     elif animal == "horse":
-        sound == "neigh"
+        sound = "neigh"
 
     else :
-        sound == "Hello"
+        sound = "Hello"
     
     return f"{sound.capitalize()}! Nice to meet you"
 
 print(greeting("dog"))
 
 ```
-This would have to be done to add the new animl to each of the functions or attributes, so adding a new animal may be time consuming compared to the object oriented approach.
+This would have to be done to add the new animal to each of the functions or attributes, so adding a new animal may be time consuming compared to the object oriented approach.
 
 In contrast, when using the functional paradigm, adding another behaviour (a row) like a function which governs animal movement for each animal can be easier than in the OOP approach.
 
-:::
+<!--:::-->
 
 ## Why We Use OOP in Python
 
-Object-Oriented Programming (OOP) helps us **model real-world entities** as objects that combine **data and behavior**. 
+Object-Oriented Programming (OOP) helps us **model real-world entities** as objects that combine **data and behaviour**. 
 
 It can make code more **modular, reusable, and easier to maintain**, especially in large programs. Compared to functional programming, OOP is useful when managing complex state or hierarchical relationships, while functional programming (focusing on independent functions) can be better in particular for operations that do not depend on changing state and always produce the same output. You can also think of it as object oriented programming being better suited for projects where data and operations are naturally grouped.
 
 With OOP, complex programs can be broken into manageable, reusable components through classes, inheritance, and polymorphism, (which we will look at these in more detail next) which also helps reduce duplication and improves collaboration on large projects.
 
-## Advantages and Disadvantages of OOP vs Functional Programming 
-<!--(maybe move this table to nearer the end - at least after inheritance and have an exercise asking participants to choose)-->
+<!--## Advantages and Disadvantages of OOP vs Functional Programming 
+(maybe move this table to nearer the end - at least after inheritance and have an exercise asking participants to choose)
 
 | Aspect | OOP Advantages | OOP Disadvantages |
 |--------|----------------|-------------------|
 | Modularity | Encapsulates data and behavior in classes, making code organized | Can create complex class hierarchies that are hard to manage |
 | Reusability | Inheritance and polymorphism allow code reuse | Overuse of inheritance can make code rigid or confusing |
-| Readability | Easier to understand for programs modeling real-world entities | Sometimes more boilerplate (repeated/redundant) code than functional style |
+| Readability | Easier to understand for programs modelling real-world entities | Sometimes more boilerplate (repeated/redundant) code than functional style |
 | State Management | Objects can maintain state over time | Shared state can cause unintended side effects |
 | Testing | Methods can be tested individually | Mutable state makes some tests harder than pure functions |
 | Suitability | Great for GUI, games, simulations, and systems with evolving state | Less suited for purely computational pipelines or data transformations with standard input-output relationships|
 
 Do not worry if you do not quite understand many of these points yet - they will become clearer as we actually look at how to define and use a `class` in python.
 
+-->
+
 ::: {.callout-note}
 
 #### Recap: mutability
 
-Remember that mutable types and objects can be modified after they are created, whereas immutable data types cannot be modified.
+Remember that mutable types and objects can be modified after they are created, whereas immutable data types cannot be modified. 
+That is why ```my_list.append()``` did not require asignment to a variable whereas ```text.upper()``` did.
 
 Which style functional, or OOP is better when you want to ensure data fidelity i.e. ensure that data doesnt change?
 
+:::{.callout-answer}
 Though not a hard and fast rule, in object-oriented programs mutating the state, for example by modifying object attributes in place, is one of the main ways that programs progress. 
+
 In contrast the functional approach clearly separates inputs and outputs, without having objects which can make it more suited for tasks where you want to make sure the data doesn't change.
 Some functional programming languages enforce immutability (Haskell). 
+
 In practice we often mix OOP and functional programming paradigms, especially when using multiple different third party packages which may use different paradigms.
 
+:::
 :::
 
 
@@ -243,7 +265,7 @@ As data moves through the model, it passes sequentially through this collection 
 
 Benefits of OOP in ML:
 
-- Encapsulates model structure and behavior in a single object, keeping code organized.  
+- Encapsulates model structure and behavior in a single object, keeping code organised.  
 - Makes it easy to **extend or modify models**, for example by adding new layers or custom functions.  
 - Supports **reusability**, allowing trained models to be saved, loaded, and reused in different projects.  
 - Enables clear separation of concerns, with objects managing their own state independently of other parts of the program.
@@ -275,6 +297,43 @@ Benefits of OOP in custom data types:
 - Objects provide **built-in methods** for common operations, reducing the need for manual coding.  
 - Enables **consistent behavior** across similar objects, such as arrays or tables.  
 - Supports **extensibility**, allowing users to create specialized data objects with additional functionality.
+
+## Exercises
+
+::: {.callout-exercise}
+#### Warm-up: Using dictionaries
+In python dictionaries are objects which store key value pairs. The functional example above the greeting() function using conditional statements is overcomplicated.
+It can be written simply by creating a dictionary for each animal. 
+
+Write a dictionary for each animal, and the new greeting function which uses these dictionaries.
+
+:::{.callout-answer}
+
+# Create a dictionary for each animal
+dog = {"name": "dog", "sound": "woof"}
+cat = {"name": "cat", "sound": "Meow"}
+snake = {"name": "snake", "sound": "Hiss"}
+horse = {"name": "horse", "sound": "neigh"}
+
+def greeting(animal):
+    """
+    Function which takes an animal dictionary and returns the correct 
+    greeting based on the sound the animal makes.
+
+    Inputs:
+        animal (dict): A dictionary containing the animal's 'name' and 'sound'.
+
+    Outputs:
+        greeting (str): A greeting message.
+    """
+    sound = animal.get("sound", "Hello") # falls back to hello if animal dict does not have sound
+    return f"{sound.capitalize()}! Nice to meet you"
+
+print(greeting(dog))
+
+:::
+
+:::
 
 
 ## Summary

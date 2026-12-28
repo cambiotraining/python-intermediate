@@ -1,0 +1,21 @@
+---
+title: Create your own Scripts
+---
+
+::: {.callout-tip}
+#### Learning Objectives
+
+:::
+## Advantages and Disadvantages of OOP vs Functional Programming 
+
+
+| Aspect | OOP Advantages | OOP Disadvantages |
+|--------|----------------|-------------------|
+| Modularity | Encapsulates data and behavior in classes, making code organized | Can create complex class hierarchies that are hard to manage |
+| Reusability | Inheritance and polymorphism allow code reuse | Overuse of inheritance can make code rigid or confusing |
+| Readability | Easier to understand for programs modelling real-world entities | Sometimes more boilerplate (repeated/redundant) code than functional style |
+| State Management | Objects can maintain state over time | Shared state can cause unintended side effects |
+| Testing | Methods can be tested individually | Mutable state makes some tests harder than pure functions |
+| Suitability | Great for GUI, games, simulations, and systems with evolving state | Less suited for purely computational pipelines or data transformations with standard input-output relationships|
+
+Do not worry if you do not quite understand many of these points yet - they will become clearer as we actually look at how to define and use a `class` in python.
