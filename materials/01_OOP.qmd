@@ -11,18 +11,16 @@ title: Introduction to Object-Oriented Programming
 
 ## Introduction
 
-In Python, you likely have already worked with **objects** when calling functions like:
+In Python, you likely have already worked with **objects** when calling functions using the  ```object.function()``` syntax.
 
-```
-object.function()
-```
+Examples you may have seen are:
 
-Examples similar to those we have seen so far are:
-```
-For example:
+```{Python}
+# Appending to lists
 my_list = [1, 2, 3]
 my_list.append(4)
 
+# Using string methods
 text = "hello"
 text = text.upper()
 ```
