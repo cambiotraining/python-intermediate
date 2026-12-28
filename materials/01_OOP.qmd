@@ -5,11 +5,11 @@ title: Introduction to Object-Oriented Programming
 ::: {.callout-tip}
 #### Learning Objectives
 
-- Understand the OOP Paradigm in python
-- Understand why it is useful and when to use it
+- Understand the OOP Paradigm 
+- Begin to understand why it is useful and when to use it
 :::
 
-## Introduction
+## Where have you already seen object oriented programming?
 
 In Python, you likely have already worked with **objects** when calling functions using the  ```object.function()``` syntax.
 
@@ -26,7 +26,154 @@ text = text.upper()
 ```
 In these examples, `my_list` and `text` are objects, and `append()` and `upper()` are methods - functions that belong to those objects.
 
-Object-Oriented Programming (OOP) is the programming approach that explains how objects are created and how data and behavior are grouped together.
+**Object-Oriented Programming (OOP) is the programming approach that explains how objects are created and how data and behavior are grouped together.**
+
+## No Code Example
+
+Imagine you have some different animal characters, each with different attributes like size, sound as well as a function greeting. 
+You can reate a table to organise this information. 
+
+```{python}
+#| echo: false
+dog = """
+   ▄▄▄▄         ▄▄▄▄
+  ██████▄▄▄▄▄▄▄██████
+  ████▀         ▀████
+  ███   ●     ●   ███
+  ▀██             ██▀
+   ▀█    ▄███▄    █▀
+    █    ▀███▀    █
+    █   ╰──┴──╯   █
+     ▀▄   ╰─╯   ▄▀
+       ▀▀▀▀▀▀▀▀▀
+"""
+
+cat = """
+   ╱╲         ╱╲
+  ╱  ╲───────╱  ╲
+ │               │
+ │   ◉       ◉   │
+═╪══     ▼     ══╪═
+═╪══   ╰─┴─╯   ══╪═
+  ╲             ╱
+   ╰───────────╯
+"""
+
+snake = """
+  ╭─────╮
+  │ ●   ╰────────────────────╮
+>─┤      ◆   ◆   ◆   ◆   ◆   │
+  ╰──────────────────────╮   │
+  ╭──────────────────────╯   │
+  │   ◆   ◆   ◆   ◆   ◆   ◆  │
+  │   ╭──────────────────────╯
+  │   ╰──────────────────╮
+  │   ◆   ◆   ◆   ◆   ◆  ╰────╮
+  ╰───────────────────────────╯
+"""
+```
+
+```{python}
+#| echo: true
+#| code-fold: true
+#| code-summary: "Show the class code"
+class Animal:
+    """What every animal has in common."""
+
+    def __init__(self, name, picture, sound, size):
+        self.name = name
+        self.picture = picture
+        self.sound = sound
+        self.size = size
+
+    def respond(self):
+        return self.sound.capitalize() + "! Nice to meet you"
+
+    def picture_lines(self):
+        return self.picture.strip("\n").split("\n")
+
+
+animals = [
+    Animal(name="Dog", picture=dog, sound="wow", size="large"),
+    Animal(name="Cat", picture=cat, sound="meow", size="medium"),
+    Animal(name="Snake", picture=snake, sound="hiss", size="long"),
+]
+```
+
+```{python}
+#| echo: false
+#| fig-alt: "Table of a dog, a cat and a snake, showing the sound, size and respond() result for each."
+import matplotlib.pyplot as plt
+from matplotlib_inline.backend_inline import set_matplotlib_formats
+
+set_matplotlib_formats("svg")    # sharp at any size, and shrinks to fit a phone
+
+columns = [12, 37, 63]    # where each animal's column starts, in characters
+
+# A blank picture, 94 characters wide and 18 lines tall
+fig = plt.figure(figsize=(7.9, 2.95))
+ax = fig.add_axes([0, 0, 1, 1])
+ax.set_xlim(-0.5, 93.5)
+ax.set_ylim(18, 0)    # line 0 is at the top
+ax.axis("off")
+
+
+def write(x, y, text, size=11, weight="normal"):
+    # This font comes with Matplotlib, so it looks the same on every computer
+    ax.text(x, y, text, fontsize=size, weight=weight, family="DejaVu Sans Mono", va="baseline")
+
+
+# Column headings: the name and picture of each animal
+for x, animal in zip(columns, animals):
+    write(x, 1, animal.name, weight="bold")
+    for i, picture_line in enumerate(animal.picture_lines()):
+        write(x, 2.3 + i, picture_line, size=10)
+
+# Row headings
+write(0, 13.6, "sound", weight="bold")
+write(0, 15.4, "size", weight="bold")
+write(0, 17.2, "respond()", weight="bold")
+
+# Fill out the table
+for x, animal in zip(columns, animals):
+    write(x, 13.6, animal.sound)
+    write(x, 15.4, animal.size)
+    write(x, 17.2, animal.respond())
+
+# Lines between the rows
+for y in [12.3, 14.1, 15.9, 17.7]:
+    ax.axhline(y, color="black", linewidth=0.8)
+
+plt.show()
+```
+
+The table above shows a set of animals (columns), and their values for different attributes and outputs (rows). 
+For example the Dog, has the sound attribute 'woof', and the greeting response "Woof! Nice to meet you".
+
+In the OOP paradigm, you can create an animal object template ('''class''' in python), and then each different animal instance owns it's own attributes and methods.
+This would be ownership/control along the columns of the table. You could add another animal just by adding another object - and it would greet you using it's own sound attribute.
+
+Though an oversimplification, a good way of thinking of the contrast with a functional style, is that a in the functional paradigm, you might keep control along the rows. 
+Imagine adding another animal. To get the greeting correct, you might have an if statement, to check which animal it is and respond appropriately:
+
+```{python}
+def greeting(animal):
+    if animal == "dog":
+        sound = "woof"
+    elif animal == "cat":
+        sound == "Meow"
+    elif animal == "snake":
+        sound == "Hiss"
+    else :
+        sound == "Hello"
+    
+    return f"{sound.capitalize()}! Nice to meet you"
+
+print(greeting("dog"))
+
+```
+
+In contrast using the functional paradigm, adding another behaviour (a row) like a function which governs animal movement can be easier.
 
 ## Why We Use OOP in Python
 
@@ -36,7 +183,7 @@ It can make code more **modular, reusable, and easier to maintain**, especially 
 
 With OOP, complex programs can be broken into manageable, reusable components through classes, inheritance, and polymorphism, (which we will look at in more detail next) which also helps reduce duplication and improves collaboration on large projects.
 
-## Advantages and Disadvantages of OOP vs Functional Programming
+## Advantages and Disadvantages of OOP vs Functional Programming (maybe move this table to nearer the end - at least after inheritance and have an exercise asking participants to choose)
 
 | Aspect | OOP Advantages | OOP Disadvantages |
 |--------|----------------|-------------------|
