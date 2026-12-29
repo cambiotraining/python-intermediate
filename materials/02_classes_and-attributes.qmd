@@ -56,7 +56,7 @@ You can also set defaults in the same way.
 
 ::: {.callout-note}
 ### The `__init__` method and `self`
-`__init__` is a special hook in Python, and the code inside `def __init__(self, ...):` runs automatically once when an object of a class is instantiated. Its first parameter (conventionally `self`) always receives the new object being created so you can attach attributes to it.
+`__init__` is a special hook in Python, and the code inside `def __init__(self, ...):` runs automatically once when an object of a class is instantiated. Its first parameter (conventionally `self`) always receives the new object being created so you can attach attributes to it. *This is similar to most other class methods which we will look at more in the next section.*
 
 When you call `Animal("Buddy", 3, "Dog")`, Python automatically passes the new `dog1` object in as self when running the `__init__`. Writing `self.name = name` attaches that value directly to the `name` variable of `dog1`, such that it can then be accessed using `dog1.name`.
 
@@ -237,17 +237,17 @@ class Animal:
         self.species = species
         self.kingdom = kingdom
 
-print("`Animal` Class methods and attributes:")
+print("\n\033[1m`Animal` Class methods and attributes:\033[0m")
 print(dir(Animal))
 
 dog1 = Animal('Buddy', 'Dog')
-print("`dog1` methods and attributes:")
+print("\n\033[1m`dog1` methods and attributes:\033[0m")
 print(dir(dog1))
 
-print("help on the `Animal` Class")
+print("\n\033[1mhelp on the `Animal` Class\033[0m")
 help(Animal)
 
-print("help on just the `Animal` `__init__` method")
+print("\n\033[1mhelp on just the `Animal` `__init__` method\033[0m")
 help(Animal.__init__)
 
 ```
