@@ -55,7 +55,7 @@ You can also set defaults in the same way.
 
 
 ::: {.callout-note}
-#### The `__init__` method and `self`
+### The `__init__` method and `self`
 `__init__` is a special hook in Python, and the code inside `def __init__(self, ...):` runs automatically once when an object of a class is instantiated. Its first parameter (conventionally `self`) always receives the new object being created so you can attach attributes to it.
 
 When you call `Animal("Buddy", 3, "Dog")`, Python automatically passes the new `dog1` object in as self when running the `__init__`. Writing `self.name = name` attaches that value directly to the `name` variable of `dog1`, such that it can then be accessed using `dog1.name`.
@@ -91,7 +91,7 @@ You can also use print(MyClass.__dict__) or vars(MyClass) to look at all those o
 
 ## Modifying Instance Attributes
 
-You can access and modify instance attributes by using the `.` directly on the object:
+You can access and modify instance attributes by using the "`.`" syntax directly on the object:
 ```{python}
 dog1.age += 1
 dog1.name = "Buddy Jr."
@@ -154,7 +154,7 @@ print(cat1.name, cat1.kingdom)
 
 ```
 
-As those that you have changed which now have instance attibutes with the nameare left out, this can cause errors down the line.
+As those that now have instance attibutes using the same name as the original class attribute are left out, this can cause errors down the line.
 :::
 
 :::{.callout-note}
@@ -216,12 +216,6 @@ Class variables (Dog.species) are shared across all instances
 
 We will think more about variable scope in the later sections.
 
-Here is the section updated to British English, keeping it as close to your original text as possible:
-
-
-Here is the updated first section with `help(Animal.__init__)` kept right underneath `help(Animal)` in the code block and bullet list (British English throughout):
-
-```markdown
 ## Extra: Inspecting Classes with `dir()` and `help()`
 
 You can inspect what attributes and methods a class or object already has using `dir()`. 
