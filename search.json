@@ -1,0 +1,590 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Intermediate Python Programming",
+    "section": "",
+    "text": "Intermediate Python Programming",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Welcome",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "index.html#overview",
+    "href": "index.html#overview",
+    "title": "Intermediate Python Programming",
+    "section": "Overview",
+    "text": "Overview\nThis course is an intermediate Python course designed to follow on from our introductory python programming course. Participants are expected to be familiar and compentent with basic Python, including variables, data types, operators, control statemens(if, else, for while etc.), and functions. If you are unsure about the prerequisite level, please try the following [exercise] to check your knowledge.\nThis course will focus on object oriented programming, memory management (inc. pointers and garbage collection), introductory parallelisation, and package management, and will use the NumPy, ThreadpoolExecutor, and Taichi packages to when demonstrating some of these concepts.\n\n\n\n\n\n\nTipLearning Objectives\n\n\n\n\nUnderstand the principles of Object oriented programming, how it compares with the functional style, and its benefits and disadvantages.\nBe able to create classes with attributes and methods, and use class inheritance.\nUnderstand the importance of memory management and efficient code, and start to think more about benchmarking and optimising code.\nStart to understand how programs can use parallelisation and the methods used to implement parallelisation in Python.\nUnderstand in more depth how packages are build and managed in Python\n\n\n\n\nTarget Audience\nThis course is targeted at Python users who wish to improve their skills and are already familiar with basic Python syntax. It will assume that participants are approaching object oriented programming, memory management, and parallelisation for the first time.\n\n\nPrerequisites\nUsers must be competent with basic python and familiar with the material covered in the introductory python programming course. Users should test their pre-existing understanding using the following [exercise] before deciding whether to attend this course.\n\n\n\nExercises\nExercises in these materials are labelled according to their level of difficulty:\n\n\n\n\n\n\n\nLevel\nDescription\n\n\n\n\n  \nExercises in level 1 are simpler and designed to get you familiar with the concepts and syntax covered in the course.\n\n\n  \nExercises in level 2 combine different concepts together and apply it to a given task.\n\n\n  \nExercises in level 3 require going beyond the concepts and syntax introduced to solve new problems.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Welcome",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "index.html#citation-authors",
+    "href": "index.html#citation-authors",
+    "title": "Intermediate Python Programming",
+    "section": "Citation & Authors",
+    "text": "Citation & Authors\nPlease cite these materials if:\n\nYou adapted or used any of them in your own teaching.\nThese materials were useful for your research work. For example, you can cite us in the methods section of your paper: “We carried our analyses based on the recommendations in YourReferenceHere”.\n\n\nYou can cite these materials as:\n\n\"Surname\", \". (2026). \"Intermediate Python Programming\". \"https://cambiotraining.github.io/python-intermediate/\"\n\nOr in BibTeX format:\n@misc{YourReferenceHere,\n  author = {\"Surname\", \"Name\"},\n  month = {10},\n  title = {\"Intermediate Python Programming\"},\n  url = {\"https://cambiotraining.github.io/python-intermediate/\"},\n  year = {2026}\n}\nAbout the authors:\n\"Name\" \"Surname\"  \nAffiliation: \"Institution or Affiliation\" Roles: \"edit author contribution roles\"",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Welcome",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "index.html#acknowledgements",
+    "href": "index.html#acknowledgements",
+    "title": "Intermediate Python Programming",
+    "section": "Acknowledgements",
+    "text": "Acknowledgements\n\n\nList any other sources of materials that were used.\nOr other people that may have advised during the material development (but are not authors).",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Welcome",
+      "Overview"
+    ]
+  },
+  {
+    "objectID": "setup.html",
+    "href": "setup.html",
+    "title": "Data & Setup",
+    "section": "",
+    "text": "Data\nThe data used in these materials is provided as a zip file. Download and unzip the folder to your Desktop to follow along with the materials.\nDownload",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Welcome",
+      "Data & Setup"
+    ]
+  },
+  {
+    "objectID": "setup.html#software",
+    "href": "setup.html#software",
+    "title": "Data & Setup",
+    "section": "Software",
+    "text": "Software\n\nQuarto\nTo develop and render the course materials website, you will need to install Quarto:\n\nDownload and install Quarto (available for all major OS).\nIf you are developing materials using executable .qmd documents, it is recommended that you also install the extensions for your favourite IDE (e.g. RStudio, VS Code).\nIf you are developing materials using JupyterLab or Jupyter Notebooks, please install Jupytext.\n\nUse the paired notebook feature to have synchronised .ipynb/.qmd files. Only .qmd files should be pushed to the repository (.ipynb files have been added to .gitignore).",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Welcome",
+      "Data & Setup"
+    ]
+  },
+  {
+    "objectID": "materials/00-template.html",
+    "href": "materials/00-template.html",
+    "title": "1  Template Page",
+    "section": "",
+    "text": "1.1 Section\nHeadings for material sections start at level 2.\nMore guidelines for content available here: https://cambiotraining.github.io/quarto-course-template/materials/02-content_guidelines.html",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Template Page</span>"
+    ]
+  },
+  {
+    "objectID": "materials/00-template.html#summary",
+    "href": "materials/00-template.html#summary",
+    "title": "1  Template Page",
+    "section": "1.2 Summary",
+    "text": "1.2 Summary\n\n\n\n\n\n\nTipKey Points\n\n\n\n\nLast section of the page is a bulleted summary of the key points",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Template Page</span>"
+    ]
+  },
+  {
+    "objectID": "materials/01_OOP.html",
+    "href": "materials/01_OOP.html",
+    "title": "2  Introduction to Object-Oriented Programming",
+    "section": "",
+    "text": "2.1 Where have you already seen object oriented programming?\nIn Python, you likely have already worked with objects when calling functions using the object.function() syntax.\nExamples you may have seen are:\n# Appending to lists\nmy_list = [1, 2, 3]\nmy_list.append(4)\n\n# Using string methods\ntext = \"hello\"\ntext = text.upper()\nIn these examples, my_list and text are objects, and append() and upper() are methods - functions that belong to those objects.\nObject-Oriented Programming (OOP) is the programming approach that explains how objects are created and how data and behavior are grouped together.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction to Object-Oriented Programming</span>"
+    ]
+  },
+  {
+    "objectID": "materials/01_OOP.html#a-simple-way-of-thinking-about-oop",
+    "href": "materials/01_OOP.html#a-simple-way-of-thinking-about-oop",
+    "title": "2  Introduction to Object-Oriented Programming",
+    "section": "2.2 A simple way of thinking about OOP",
+    "text": "2.2 A simple way of thinking about OOP\nImagine you have some different animal characters, each with different attributes like size, sound as well as a function greeting.\nYou can create a table to organise this information:\n\n\ncode\nclass Animal:\n    \"\"\"What every animal has in common.\"\"\"\n\n    def __init__(self, name, picture, sound, size):\n        self.name = name\n        self.picture = picture\n        self.sound = sound\n        self.size = size\n\n    def respond(self):\n        return self.sound.capitalize() + \"! Nice to meet you\"\n\n    def picture_lines(self):\n        return self.picture.strip(\"\\n\").split(\"\\n\")\n\n\nanimals = [\n    Animal(name=\"Dog\", picture=dog, sound=\"woof\", size=\"large\"),\n    Animal(name=\"Cat\", picture=cat, sound=\"meow\", size=\"medium\"),\n    Animal(name=\"Snake\", picture=snake, sound=\"hiss\", size=\"long\"),\n]\n\n\n\n\n\n\n\n\n\n\n\nThe table above shows a set of animals (columns), and their values for different attributes and outputs (rows). For example, the Dog, has the sound attribute “woof”, and the greeting response “Woof! Nice to meet you”.\nIn the OOP paradigm, you can create an animal object template (class in python), which has template attributes and methods.\nEach different animal uses that template to create an instance which owns its own attributes and methods. In this way the OOP approach represents ownership/control along the columns of the table.\nYou could add another animal (column) just by adding another object - and it would greet you using its own sound attribute. While adding another animal is easy, to add a new attribute (row) which is unique for each animal, you would have to modify each animal.\nThough an oversimplification, a good way of thinking of the contrast with a functional style, is that in the functional paradigm you might keep control along the rows. Imagine adding another animal. To get the greeting correct, you might have an if statement, to check which animal it is and respond appropriately:\n\ndef greeting(animal):\n    \"\"\"\n    function which takes the animal name and returns correct greeting based on the sound each animal makes\n\n    Inputs:\n        animal (str): The name of the animal.\n\n    Outputs:\n        greeting (str): A greeting message.\n\n    Note: some would argue this is more of a procedural style, rather than functional\n          it is only for illustrative purposes\n    \"\"\"\n\n    if animal == \"dog\":\n        sound = \"woof\"\n\n    elif animal == \"cat\":\n        sound = \"Meow\"\n\n    elif animal == \"snake\":\n        sound = \"Hiss\"\n\n    # extra animal - horse added\n    elif animal == \"horse\":\n        sound = \"neigh\"\n\n    else :\n        sound = \"Hello\"\n    \n    return f\"{sound.capitalize()}! Nice to meet you\"\n\nprint(greeting(\"dog\"))\n\nWoof! Nice to meet you\n\n\nThis would have to be done to add the new animal to each of the functions or attributes, so adding a new animal may be time consuming compared to the object oriented approach.\nIn contrast, when using the functional paradigm, adding another behaviour (a row) like a function which governs animal movement for each animal can be easier than in the OOP approach.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction to Object-Oriented Programming</span>"
+    ]
+  },
+  {
+    "objectID": "materials/01_OOP.html#why-we-use-oop-in-python",
+    "href": "materials/01_OOP.html#why-we-use-oop-in-python",
+    "title": "2  Introduction to Object-Oriented Programming",
+    "section": "2.3 Why We Use OOP in Python",
+    "text": "2.3 Why We Use OOP in Python\nObject-Oriented Programming (OOP) helps us model real-world entities as objects that combine data and behaviour.\nIt can make code more modular, reusable, and easier to maintain, especially in large programs. Compared to functional programming, OOP is useful when managing complex state or hierarchical relationships, while functional programming (focusing on independent functions) can be better in particular for operations that do not depend on changing state and always produce the same output. You can also think of it as object oriented programming being better suited for projects where data and operations are naturally grouped.\nWith OOP, complex programs can be broken into manageable, reusable components through classes, inheritance, and polymorphism, (which we will look at these in more detail next) which also helps reduce duplication and improves collaboration on large projects.\n\n\n\n\n\n\n\nNoteRecap: mutability\n\n\n\nRemember that mutable types and objects can be modified after they are created, whereas immutable data types cannot be modified. That is why my_list.append() did not require asignment to a variable whereas text.upper() did.\nWhich style functional, or OOP is better when you want to ensure data fidelity i.e. ensure that data doesnt change?\n\n\n\n\n\n\nAnswerAnswer\n\n\n\n\n\n\nThough not a hard and fast rule, in object-oriented programs mutating the state, for example by modifying object attributes in place, is one of the main ways that programs progress.\nIn contrast the functional approach clearly separates inputs and outputs, without having objects which can make it more suited for tasks where you want to make sure the data doesn’t change. Some functional programming languages enforce immutability (Haskell).\nIn practice we often mix OOP and functional programming paradigms, especially when using multiple different third party packages which may use different paradigms.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction to Object-Oriented Programming</span>"
+    ]
+  },
+  {
+    "objectID": "materials/01_OOP.html#where-is-oop-used",
+    "href": "materials/01_OOP.html#where-is-oop-used",
+    "title": "2  Introduction to Object-Oriented Programming",
+    "section": "2.4 Where is OOP used?",
+    "text": "2.4 Where is OOP used?\nMachine Learning\nIn deep learning frameworks like PyTorch and TensorFlow, models, layers, and sublayers are naturally represented as objects. A model is essentially a container built by combining and chaining together multiple smaller layer objects such as linear layers, convolutional layers, and activation functions—into a structured architecture.\nEach object manages two core things:\n\nParameters: Its internal data, such as weights, biases, and any nested layers.\nBehaviours: Its methods, such as forward computation and training routines.\n\nAs data moves through the model, it passes sequentially through this collection of connected layers, with each object handling its own specific computation.\nBenefits of OOP in ML:\n\nEncapsulates model structure and behavior in a single object, keeping code organised.\n\nMakes it easy to extend or modify models, for example by adding new layers or custom functions.\n\nSupports reusability, allowing trained models to be saved, loaded, and reused in different projects.\n\nEnables clear separation of concerns, with objects managing their own state independently of other parts of the program.\n\nAn understanding of Object oriented programming is therefore recommended before attending our deep learning course which uses pytorch\n\nSimulations and Games\nSimulations and games involve entities with states and behaviors, such as players, enemies, vehicles, or particles. Each entity can be modeled as a different type of object, and individual entities are objects with attributes (like position, health, or speed) and methods (like move, attack, or interact).\nBenefits of OOP in simulations and games:\n\nEach object maintains its own state, allowing multiple entities to exist and behave independently.\n\nMethods encapsulate behavior, so objects can act in a controlled, predictable way.\n\nSubclasses allow specialized behavior, such as different types of enemies or vehicles.\n\nOrganizes complex interactions between objects, making large simulations or games easier to design and maintain.\n\n\nCustom Data Types (NumPy, pandas)\nLibraries like NumPy and pandas use OOP to implement custom data types, such as arrays, DataFrames, or Series. These objects store data internally and provide methods for operations like aggregation, transformation, or filtering.\nBenefits of OOP in custom data types:\n\nData is encapsulated in objects, preventing accidental misuse.\n\nObjects provide built-in methods for common operations, reducing the need for manual coding.\n\nEnables consistent behavior across similar objects, such as arrays or tables.\n\nSupports extensibility, allowing users to create specialized data objects with additional functionality.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction to Object-Oriented Programming</span>"
+    ]
+  },
+  {
+    "objectID": "materials/01_OOP.html#exercises",
+    "href": "materials/01_OOP.html#exercises",
+    "title": "2  Introduction to Object-Oriented Programming",
+    "section": "2.5 Exercises",
+    "text": "2.5 Exercises\n\n\n\n\n\n\nExerciseExercise 1 - Warm-up: Using dictionaries\n\n\n\n\n\n\nIn python dictionaries are objects which store key value pairs. The functional example above the greeting() function using conditional statements is overcomplicated. It can be written simply by creating a dictionary for each animal.\nWrite a dictionary for each animal, and the new greeting function which uses these dictionaries.\n\n\n\n\n\n\nAnswerAnswer\n\n\n\n\n\n\n3 Create a dictionary for each animal\ndog = {“name”: “dog”, “sound”: “woof”} cat = {“name”: “cat”, “sound”: “Meow”} snake = {“name”: “snake”, “sound”: “Hiss”} horse = {“name”: “horse”, “sound”: “neigh”}\ndef greeting(animal): ““” Function which takes an animal dictionary and returns the correct greeting based on the sound the animal makes.\nInputs:\n    animal (dict): A dictionary containing the animal's 'name' and 'sound'.\n\nOutputs:\n    greeting (str): A greeting message.\n\"\"\"\nsound = animal.get(\"sound\", \"Hello\") # falls back to hello if animal dict does not have sound\nreturn f\"{sound.capitalize()}! Nice to meet you\"\nprint(greeting(dog))",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction to Object-Oriented Programming</span>"
+    ]
+  },
+  {
+    "objectID": "materials/01_OOP.html#summary",
+    "href": "materials/01_OOP.html#summary",
+    "title": "2  Introduction to Object-Oriented Programming",
+    "section": "3.1 Summary",
+    "text": "3.1 Summary\nOOP is a very useful paradigm that organises code into objects, keeping related data (attributes) and behaviours (methods) together. OOP is often best when programs require stateful objects and hierarchical relationships, while functional programming is often best for stateless, predictable operations like data processing and mathematical computations.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Introduction to Object-Oriented Programming</span>"
+    ]
+  },
+  {
+    "objectID": "materials/02_classes_and-attributes.html",
+    "href": "materials/02_classes_and-attributes.html",
+    "title": "3  Classes and Attributes",
+    "section": "",
+    "text": "3.1 Classes and Object Instantiation\nA class is a blueprint for creating objects. Once a class is defined, you can instantiate objects (create instances of that class) like this:\nclass Animal:\n    pass  # placeholder for now\n\n# Instantiate a Dog object\nmy_dog = Animal()\nmy_cat = Animal()\nmy_dog and my_cat are two separate objects created from the Animal class.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Classes and Attributes</span>"
+    ]
+  },
+  {
+    "objectID": "materials/02_classes_and-attributes.html#classes-and-object-instantiation",
+    "href": "materials/02_classes_and-attributes.html#classes-and-object-instantiation",
+    "title": "3  Classes and Attributes",
+    "section": "",
+    "text": "Important\n\n\n\nThe convention is to use capital letters ate the start of each word in PascalCase for classes. This is the convention and python will not throw errors if you do not, however it is good practice for code legibility.\nRemember that the convention for functions was snake_case",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Classes and Attributes</span>"
+    ]
+  },
+  {
+    "objectID": "materials/02_classes_and-attributes.html#instance-attributes-object-specific",
+    "href": "materials/02_classes_and-attributes.html#instance-attributes-object-specific",
+    "title": "3  Classes and Attributes",
+    "section": "3.2 Instance Attributes (Object-Specific)",
+    "text": "3.2 Instance Attributes (Object-Specific)\nInstance attributes belong to a specific object. They are usually defined in the init method using self:\n\nclass Animal:\n    def __init__(self, name, age, species):\n        self.name = name       # instance attribute\n        self.age = age         # instance attribute\n        self.species = species # instance attribute\n\n\ndog1 = Animal(\"Buddy\", 3, \"Dog\")\ncat1 = Animal(\"Mittens\", 5, \"Cat\")\n\nprint(dog1.name, dog1.age, dog1.species)\nprint(cat1.name, cat1.age, cat1.species)\n\nBuddy 3 Dog\nMittens 5 Cat\n\n\nIn the same way as you pass variables to a function, when you instantiate a class to create an object of the class you can pass in variables. You can also set defaults in the same way.\n\n\n\n\n\n\nNoteThe __init__ method and self\n\n\n\n__init__ is a special hook in Python, and the code inside def __init__(self, ...): runs automatically once when an object of a class is instantiated. Its first parameter (conventionally self) always receives the new object being created so you can attach attributes to it. This is similar to most other class methods which we will look at more in the next section.\nWhen you call Animal(\"Buddy\", 3, \"Dog\"), Python automatically passes the new dog1 object in as self when running the __init__. Writing self.name = name attaches that value directly to the name variable of dog1, such that it can then be accessed using dog1.name.\nAs mentioned self is not a Python keyword, but is the word conventionally used. It is best to stick to it so your code is understandable by others, however the below would also work:\n\nclass Animal:\n    def __init__(me, name, age):\n        me.name = name\n        me.age = age\n\ndog1 = Animal(\"Buddy\", 3)\nprint(dog1.name)  # Buddy\n\nBuddy\n\n\nHowever, omitting that first parameter entirely from __init__ will cause a TypeError because Python still tries to pass the new object in.\n\n\n\n\n\n\n\n\nExerciseExercise 1 - printing class attributes\n\n\n\n\n\n\nLevel:  dir(MyClass) outputs a list of all the attributes. This includes methods, inherited attributes, and special methods - which we will look at next.\nTry print(dir(MyClass)) to see the attributes present.\nYou can also use print(MyClass.__dict__) or vars(MyClass) to look at all those only defined on the class object.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Classes and Attributes</span>"
+    ]
+  },
+  {
+    "objectID": "materials/02_classes_and-attributes.html#modifying-instance-attributes",
+    "href": "materials/02_classes_and-attributes.html#modifying-instance-attributes",
+    "title": "3  Classes and Attributes",
+    "section": "3.3 Modifying Instance Attributes",
+    "text": "3.3 Modifying Instance Attributes\nYou can access and modify instance attributes by using the “.” syntax directly on the object:\n\ndog1.age += 1\ndog1.name = \"Buddy Jr.\"\nprint(dog1.name, dog1.age)\n\nBuddy Jr. 4\n\n\nEach object maintains its own copy of instance attributes, so modifying one object does not affect others.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Classes and Attributes</span>"
+    ]
+  },
+  {
+    "objectID": "materials/02_classes_and-attributes.html#class-attributes-shared-across-objects",
+    "href": "materials/02_classes_and-attributes.html#class-attributes-shared-across-objects",
+    "title": "3  Classes and Attributes",
+    "section": "3.4 Class Attributes (Shared Across Objects)",
+    "text": "3.4 Class Attributes (Shared Across Objects)\nClass attributes belong to the class itself and are shared by all objects:\n\nclass Animal:\n    kingdom = \"Animalia\"  # class attribute shared by all instances\n\n    def __init__(self, name, species):\n        self.name = name\n        self.species = species\n\ndog1 = Animal(\"Buddy\", \"Dog\")\ncat1 = Animal(\"Mittens\", \"Cat\")\n\nprint(\"dog1 kingdom:\", dog1.kingdom)\nprint(\"cat1 kingdom:\", cat1.kingdom)\n\ndog1 kingdom: Animalia\ncat1 kingdom: Animalia",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Classes and Attributes</span>"
+    ]
+  },
+  {
+    "objectID": "materials/02_classes_and-attributes.html#modifying-class-attributes",
+    "href": "materials/02_classes_and-attributes.html#modifying-class-attributes",
+    "title": "3  Classes and Attributes",
+    "section": "3.5 Modifying Class Attributes",
+    "text": "3.5 Modifying Class Attributes\nYou can modify a class attribute either for the whole class or for a specific instance:\nChange for all objects\n\nAnimal.kingdom = \"Vertebrates\"\nprint(\"dog1 kingdom:\", dog1.kingdom)\nprint(\"cat1 kingdom:\", cat1.kingdom)\n\ndog1 kingdom: Vertebrates\ncat1 kingdom: Vertebrates\n\n\nOverride for one instance\n\ncerberus = Animal(\"Cerberus\", \"Three-Headed Dog\")\ncerberus.kingdom = \"Mythical Beast\"\n\nprint(cerberus.name, cerberus.kingdom)\nprint(cat1.name, cat1.kingdom) \n\nCerberus Mythical Beast\nMittens Vertebrates\n\n\nAssigning to cerberus.kingdom creates a new instance attribute on cerberus, leaving the class attribute unchanged for other instances.\n\n\n\n\n\n\nWarning\n\n\n\nIf you later change Animal.kingdom again, cerberus will keep its own \"Mythical Beast\" value while dog1 and cat1 pick up the new class value:\n\nAnimal.kingdom = \"mammalia\"\nprint(cerberus.name, cerberus.kingdom)  # Mythical Beast (shadowed by its instance attribute)\nprint(dog1.name, dog1.kingdom)\nprint(cat1.name, cat1.kingdom)\n\nCerberus Mythical Beast\nBuddy mammalia\nMittens mammalia\n\n\nAs those that now have instance attibutes using the same name as the original class attribute are left out, this can cause errors down the line.\n\n\n\n\n\n\n\n\nNote\n\n\n\nIn practice, class attributes are used less often than instance attributes with default values. They are best reserved for constants or metadata that are truly shared by every object of the class (like kingdom = \"Animalia\") and might need to change across the whole class.\nIf a value might differ between instances, but most are the same, you can define it as an instance attribute inside __init__ , but with a default value:\n\nclass Animal:\n    def __init__(self, name, species, kingdom=\"Animalia\"):\n        self.name = name\n        self.species = species\n        self.kingdom = kingdom\n\ndog1 = Animal(\"Buddy\", \"Dog\")                             # uses the default \"Animalia\"\ncerberus = Animal(\"Cerberus\", \"Three-Headed Dog\", \"Mythical Beast\")  # overrides the default\n\nprint(dog1.name, dog1.kingdom)      # Animalia\nprint(dog1.kingdom, cerberus.kingdom)  # Mythical Beast\n\nBuddy Animalia\nAnimalia Mythical Beast",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Classes and Attributes</span>"
+    ]
+  },
+  {
+    "objectID": "materials/02_classes_and-attributes.html#recap-global-and-local-variables",
+    "href": "materials/02_classes_and-attributes.html#recap-global-and-local-variables",
+    "title": "3  Classes and Attributes",
+    "section": "3.6 Recap: Global and Local Variables",
+    "text": "3.6 Recap: Global and Local Variables\nGlobal variables are defined outside functions or classes and can be accessed anywhere:\ncount = 0  # global variable\nLocal variables exist only inside a function or method:\n\ndef example():\n    x = 10  # local variable\n    print(x)\n\nexample()\n\n10\n\n\nThe following would throw an error:\n\ntry:\n    print(x)\nexcept Exception as e:\n    print(f\"Error message: {e}\")\n\nError message: name 'x' is not defined\n\n\nRemember: Instance variables (self.name) are specific to an object Class variables (Dog.species) are shared across all instances\n\n\n\nVariable Type\nScope\n\n\n\n\nGlobal\nEntire program\n\n\nLocal\nInside a function/method\n\n\nInstance\nSpecific object\n\n\nClass\nShared by all objects of the same class\n\n\n\nWe will think more about variable scope in the later sections.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Classes and Attributes</span>"
+    ]
+  },
+  {
+    "objectID": "materials/02_classes_and-attributes.html#extra-inspecting-classes-with-dir-and-help",
+    "href": "materials/02_classes_and-attributes.html#extra-inspecting-classes-with-dir-and-help",
+    "title": "3  Classes and Attributes",
+    "section": "3.7 Extra: Inspecting Classes with dir() and help()",
+    "text": "3.7 Extra: Inspecting Classes with dir() and help()\nYou can inspect what attributes and methods a class or object already has using dir(). Every Python class comes with built-in special (“dunder”) methods—including __init__, __str__, and __repr__.\n(Note: any methods defined on the class will also appear in this list, though we haven’t covered writing your own methods yet.)\nYou will also have seen docstring comments using the triple quotes \"\"\" used when writing functions. These can be used with classes as well, and are returned using the help() function.\n\nclass Animal:\n    \"\"\"Represents an animal with a name, species, and kingdom.\"\"\"\n\n    def __init__(self, name, species, kingdom=\"Animalia\"):\n        \"\"\"Initialise a new Animal instance.\"\"\"\n        self.name = name\n        self.species = species\n        self.kingdom = kingdom\n\nprint(\"\\n\\033[1m`Animal` Class methods and attributes:\\033[0m\")\nprint(dir(Animal))\n\ndog1 = Animal('Buddy', 'Dog')\nprint(\"\\n\\033[1m`dog1` methods and attributes:\\033[0m\")\nprint(dir(dog1))\n\nprint(\"\\n\\033[1mhelp on the `Animal` Class\\033[0m\")\nhelp(Animal)\n\nprint(\"\\n\\033[1mhelp on just the `Animal` `__init__` method\\033[0m\")\nhelp(Animal.__init__)\n\n\n`Animal` Class methods and attributes:\n['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__']\n\n`dog1` methods and attributes:\n['__class__', '__delattr__', '__dict__', '__dir__', '__doc__', '__eq__', '__firstlineno__', '__format__', '__ge__', '__getattribute__', '__getstate__', '__gt__', '__hash__', '__init__', '__init_subclass__', '__le__', '__lt__', '__module__', '__ne__', '__new__', '__reduce__', '__reduce_ex__', '__repr__', '__setattr__', '__sizeof__', '__static_attributes__', '__str__', '__subclasshook__', '__weakref__', 'kingdom', 'name', 'species']\n\nhelp on the `Animal` Class\nHelp on class Animal in module __main__:\n\nclass Animal(builtins.object)\n |  Animal(name, species, kingdom='Animalia')\n |\n |  Represents an animal with a name, species, and kingdom.\n |\n |  Methods defined here:\n |\n |  __init__(self, name, species, kingdom='Animalia')\n |      Initialise a new Animal instance.\n |\n |  ----------------------------------------------------------------------\n |  Data descriptors defined here:\n |\n |  __dict__\n |      dictionary for instance variables\n |\n |  __weakref__\n |      list of weak references to the object\n\n\nhelp on just the `Animal` `__init__` method\nHelp on function __init__ in module __main__:\n\n__init__(self, name, species, kingdom='Animalia')\n    Initialise a new Animal instance.\n\n\n\n\n\nHere is what each line shows you:\n\nprint(dir(Animal)): Lists the built-in dunder attributes and methods belonging to the Animal class itself (such as '__init__', '__repr__', and '__str__'). It does not include instance attributes like 'name' or 'species', because those only get created when an object is instantiated.\nprint(dir(dog1)): Lists everything from the Animal class plus the instance attributes attached directly to dog1—so you will now see 'name', 'species', and 'kingdom' at the end of the list.\nhelp(Animal): Displays the class docstring (the \"\"\"...\"\"\" text directly under class Animal:), along with the docstring and signature for __init__.\nhelp(Animal.__init__): Displays just the docstring and signature for __init__, which is a quick way to check the constructor’s arguments and default values.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Classes and Attributes</span>"
+    ]
+  },
+  {
+    "objectID": "materials/02_classes_and-attributes.html#commenting-your-instantiated-objects-__str__-and-__repr__",
+    "href": "materials/02_classes_and-attributes.html#commenting-your-instantiated-objects-__str__-and-__repr__",
+    "title": "3  Classes and Attributes",
+    "section": "3.8 Commenting Your Instantiated Objects: __str__ and __repr__",
+    "text": "3.8 Commenting Your Instantiated Objects: __str__ and __repr__\nThe __str__ and __repr__ special methods can be useful in commenting and enabling easy checking of instantiated objects:\n\n__str__ returns a friendly, human-readable string (used by print() and str()).\n__repr__ returns an unambiguous, developer-focused string (used in the REPL/debuggers/lists).\n\n\nclass Animal:\n    def __init__(self, name, species):\n        self.name = name\n        self.species = species\n\n    def __str__(self):\n        # Friendly, human-readable output (used by print())\n        return f\"{self.name} is a {self.species}\"\n\n    def __repr__(self):\n        # Unambiguous developer output (used in REPL/debuggers/lists)\n        return f\"Animal(name={self.name!r}, species={self.species!r})\"\n\n\nmy_dog = Animal(\"Rex\", \"Dog\")\nmy_cat = Animal(\"Mittens\", \"Cat\")\n\nprint(type(my_dog))          # &lt;class '__main__.Animal'&gt;\nprint(my_dog)                # Rex is a Dog                        (calls __str__)\nprint(repr(my_dog))          # Animal(name='Rex', species='Dog')   (calls __repr__)\nprint([my_dog, my_cat])      # [Animal(name='Rex', species='Dog'), Animal(name='Mittens', species='Cat')] (calls __repr__)\n\n&lt;class '__main__.Animal'&gt;\nRex is a Dog\nAnimal(name='Rex', species='Dog')\n[Animal(name='Rex', species='Dog'), Animal(name='Mittens', species='Cat')]",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Classes and Attributes</span>"
+    ]
+  },
+  {
+    "objectID": "materials/02_classes_and-attributes.html#exercises",
+    "href": "materials/02_classes_and-attributes.html#exercises",
+    "title": "3  Classes and Attributes",
+    "section": "3.9 Exercises",
+    "text": "3.9 Exercises\n\n\n\n\n\n\nNote\n\n\n\nIf you only define one of these, define __repr__. When __str__ is missing, Python automatically falls back to __repr__ whenever you call print(). Also notice the !r in the f-string—it formats the values using repr(), automatically adding quotes around strings like 'Rex'.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Classes and Attributes</span>"
+    ]
+  },
+  {
+    "objectID": "materials/02_classes_and-attributes.html#summary",
+    "href": "materials/02_classes_and-attributes.html#summary",
+    "title": "3  Classes and Attributes",
+    "section": "3.10 Summary",
+    "text": "3.10 Summary\nClasses are templates for objects defined using the class key word in python. Instances of the class are created by calling the class name, which automatically runs the __init__ method in the definition to add the desired attributes to the object, in addition to any class attributes shared by all objects which use the same class template.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Classes and Attributes</span>"
+    ]
+  },
+  {
+    "objectID": "materials/03_class_methods.html",
+    "href": "materials/03_class_methods.html",
+    "title": "4  Instance Methods",
+    "section": "",
+    "text": "4.1 Defining Instance Methods\nMethods are functions defined inside a class. Instance methods describe what an object can do and typically operate on the object’s internal data (its attributes).\nsee the following example:\nclass Animal:\n    kingdom = \"Animalia\"\n\n    def __init__(self, name, species, sound):\n        self.name = name\n        self.species = species\n        self.sound = sound\n\n    def speak(self):\n        print(f\"{self.name} the {self.species} says {self.sound}!\")\n\ndog1 = Animal(\"Buddy\", \"Dog\", \"Woof\")\ndog1.speak()\n\nBuddy the Dog says Woof!\nKey points:\nWhy self Is Important\nSelf allows each object to behave independently.\nFor example, if you create multiple Dog objects, each one has its own name, but they all share the same speak() method definition. The value of self changes depending on which object is calling the method:\ncat1 = Animal(\"Mittens\", \"Cat\", \"Meow\")\ncat1.speak()\n\nMittens the Cat says Meow!\nMethods can take in other inputs Instance methods are not limited to acting on the object’s attributes. They can also take other inputs and thereby enable objects to interact with the environment, other objects, and user inputs. See the following example:\nclass Animal:\n    kingdom = \"Animalia\"\n\n    def __init__(self, name, species, sound):\n        self.name = name\n        self.species = species\n        self.sound = sound\n\n    def speak(self):\n        print(f\"{self.name} the {self.species} says {self.sound}!\")\n\n    def eat(self, food, quantity=1):\n        print(f\"{self.name} eats {quantity} {food}.\")\n\ndog1 = Animal(\"Buddy\", \"Dog\", \"Woof\")\ndog1.speak()\ndog1.eat(\"biscuits\", 3)\ndog1.eat(\"bone\")\n\nBuddy the Dog says Woof!\nBuddy eats 3 biscuits.\nBuddy eats 1 bone.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Instance Methods</span>"
+    ]
+  },
+  {
+    "objectID": "materials/03_class_methods.html#defining-instance-methods",
+    "href": "materials/03_class_methods.html#defining-instance-methods",
+    "title": "4  Instance Methods",
+    "section": "",
+    "text": "Methods are defined inside a class.\nThe first parameter of an instance method is self, which refers to the current object.\nMethods are called using the syntax object.method().\nBecause instance methods have access to self, they can read and modify object-specific data such as self.name.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Instance Methods</span>"
+    ]
+  },
+  {
+    "objectID": "materials/03_class_methods.html#helper-methods",
+    "href": "materials/03_class_methods.html#helper-methods",
+    "title": "4  Instance Methods",
+    "section": "4.2 Helper Methods",
+    "text": "4.2 Helper Methods\nSometimes, a method needs a small internal function to perform part of its task. These are called helper methods.\nBy convention, helper methods are prefixed with a single underscore (_) to indicate that they are internal to the class and not part of the public interface.\nSee the following example:\n\nclass Animal:\n    kingdom = \"Animalia\"\n\n    def __init__(self, name, species, sound):\n        self.name = name\n        self.species = species\n        self.sound = sound\n\n    def speak(self):\n        return f\"{self.name} the {self.species} says {self._format_sound()}!\"\n\n    def _format_sound(self):\n        return self.sound.upper()\n\ndog1 = Animal(\"Buddy\", \"Dog\", \"Woof\")\nprint(dog1.speak())\n\nBuddy the Dog says WOOF!\n\n\nNote:\n\n_format_sound() is used only inside the class.\nUsers of the class are expected to call speak(), not the helper method.\nThe underscore is a convention, not a strict rule, but it signals “internal use”.\n\nHelper methods helps keep the class interface clean and easy to use.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Instance Methods</span>"
+    ]
+  },
+  {
+    "objectID": "materials/03_class_methods.html#methods-can-modify-attributes",
+    "href": "materials/03_class_methods.html#methods-can-modify-attributes",
+    "title": "4  Instance Methods",
+    "section": "4.3 Methods Can Modify Attributes",
+    "text": "4.3 Methods Can Modify Attributes\nMethods are the primary way objects change their internal state.\nclass Animal:\n    kingdom = \"Animalia\"\n\n    def __init__(self, name, species, age):\n        self.name = name\n        self.species = species\n        self.age = age\n\n    def birthday(self):\n        self.age += 1\n        print(f\"{self.name} the {self.species} is now {self.age} years old!\")\n\ndog1 = Animal(\"Buddy\", \"Dog\", 3)\ndog1.birthday()\nThe method birthday() modifies the instance attribute self.age. This keeps changes to object data controlled and predictable.\nDirectly modifying attributes is possible as we have seen, but methods provide a safer, clearer approach.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Instance Methods</span>"
+    ]
+  },
+  {
+    "objectID": "materials/03_class_methods.html#instance-methods-vs-normal-functions",
+    "href": "materials/03_class_methods.html#instance-methods-vs-normal-functions",
+    "title": "4  Instance Methods",
+    "section": "4.4 Instance Methods vs Normal Functions",
+    "text": "4.4 Instance Methods vs Normal Functions\nAlthough instance methods and normal functions look similar, they serve different purposes.\nNormal Functions - Defined outside of any class. - Do not automatically receive an object. - Operate only on the data explicitly passed to them. - Best for stateless operations, calculations, or general utilities.\nExample use cases: Mathematical calculations Data transformations Helper utilities used across many parts of a program\nInstance Methods - Defined inside a class. - Automatically receive the object via self. - Can access and modify the object’s attributes. - Represent behaviour that belongs to an object.\nExample use cases: Updating an object’s state Performing actions related to an object’s data Encapsulating logic that depends on internal attributes\n\n\n\n\n\n\n\n\nAspect\nNormal Function\nInstance Method\n\n\n\n\nLocation\nOutside a class\nInside a class\n\n\nAccess to object state\nNo\nYes (via self)\n\n\nCalled using\nfunction()\nobject.method()\n\n\nBest suited for\nStateless logic and utility operations\nObject behaviour and state changes\n\n\n\nWhy Use Methods Instead of Functions?\nMethods: - Keep data and behaviour together - Make code easier to understand and maintain - Reduce errors by controlling how object data is accessed or modified\nIn object-oriented programming, methods define how objects behave, while normal functions are used for logic that does not naturally belong to a specific object.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Instance Methods</span>"
+    ]
+  },
+  {
+    "objectID": "materials/03_class_methods.html#polymorphism",
+    "href": "materials/03_class_methods.html#polymorphism",
+    "title": "4  Instance Methods",
+    "section": "4.5 Polymorphism",
+    "text": "4.5 Polymorphism\nDifferent classes can each have different implementations of a method. This is called polymorphism. Polymorphism is an object-oriented programming principle that allows different objects to respond to the same method call in different ways, depending on their type.\nIn practical terms, it means you can write code that works with multiple object types through a common interface, without needing to know the specific class of each object.\nThe same method name can produce different behaviour when invoked on different objects.\nLook at the following example:\nclass Animal:\n    def __init__(self, name, meals_per_day, calories_per_meal):\n        self.name = name\n        self.meals_per_day = meals_per_day\n        self.calories_per_meal = calories_per_meal\n\n    def daily_energy(self):\n        return self.meals_per_day * self.calories_per_meal\n\nclass Plant:\n    def __init__(self, name, leaf_area, sunlight_hours):\n        self.name = name\n        self.leaf_area = leaf_area\n        self.sunlight_hours = sunlight_hours\n\n    def daily_energy(self):\n        return self.leaf_area * self.sunlight_hours * 15\n\nclass Fungus:\n    def __init__(self, name, organic_matter_grams):\n        self.name = name\n        self.organic_matter_grams = organic_matter_grams\n\n    def daily_energy(self):\n        return self.organic_matter_grams * 4\n\norganisms = [\n    Animal(\"Buddy\", 2, 350),\n    Plant(\"Oak\", 4, 6),\n    Fungus(\"Mushroom\", 50),\n]\n\nfor organism in organisms:\n    print(f\"{organism.name}: {organism.daily_energy()} kcal\")\n\nHere each type of living thing, Animal, Plant, and Fungus, stores different attributes and are created independently. However, they all have a daily_energy() method, which can be called in the same way. As the implementation for calculating the daily energy is different in each case, the behaviour is determined by the class.\nHow Polymorphism Works in Python\nMethod lookup at runtime: Python determines the method to call at runtime.\nDuck typing: Objects do not need a shared base class—only the same method names (as in Animal, Plant, and Fungus above).\nMethod overriding: Subclasses redefine behaviour (covered in the Inheritance section next).\nWhy Polymorphism Is Important\n\nReduces conditional logic\nImproves extensibility\nEnables clean APIs and frameworks\nCentral to plugin systems and ML libraries\n\nPolymorphism allows different objects to be used interchangeably as long as they implement the same methods, with behaviour determined at runtime.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Instance Methods</span>"
+    ]
+  },
+  {
+    "objectID": "materials/03_class_methods.html#extra-classmethod-and-staticmethod",
+    "href": "materials/03_class_methods.html#extra-classmethod-and-staticmethod",
+    "title": "4  Instance Methods",
+    "section": "4.6 Extra: @classmethod and @staticmethod",
+    "text": "4.6 Extra: @classmethod and @staticmethod\nSo far, we have discussed instance methods, which use self and operate on individual objects.\nPython also provides class methods and static methods, which serve different purposes.\n@classmethod\nA class method is a method that operates on the class itself, not on a specific object. Instead of receiving self, it receives cls, which refers to the class.\nKey characteristics:\n\nDefined using the @classmethod decorator\nReceives the class as the first argument (cls)\nCan access and modify class attributes\nCannot directly access instance-specific data unless it is passed in\n\nTypical use cases:\n\nFactory methods that create and return new objects\nMethods that need to work with class-level data\nAlternative constructors\n\nConceptual examples:\n\nA class method that keeps track of how many objects have been created\nA method that creates objects with preset or default configurations\n\n@staticmethod\nA static method does not receive self or cls. It behaves like a normal function but is logically grouped inside a class.\nKey characteristics:\n\nDefined using the @staticmethod decorator\nNo automatic access to instance or class data\nIncluded in the class for organisational clarity\n\nTypical use cases:\n\nUtility functions related to the class’s concept\nValidation or formatting logic\nHelper functionality that conceptually belongs to the class but does not depend on object state\n\nConceptual examples:\n\nA method that validates input values before creating an object\nA mathematical helper related to a class’s purpose\n\nExample\n\nclass Animal:\n    kingdom = \"Animalia\"\n    count = 0\n\n    def __init__(self, name, species, age):\n        if not self.is_valid_age(age):\n            raise ValueError(\"Age must be a non-negative integer.\")\n        self.name = name\n        self.species = species\n        self.age = age\n        Animal.count += 1\n\n    # Class method: accesses class-level data\n    @classmethod\n    def get_count(cls):\n        return f\"Total animals created: {cls.count}\"\n\n\n    # Static method: validation helper with no access to self or cls\n    @staticmethod\n    def is_valid_age(age):\n        return isinstance(age, int) and age &gt;= 0\n\n# Creating instances via __init__ and the @classmethod factory\ndog1 = Animal(\"Buddy\", \"Dog\", 3)\nprint(f\"{dog1.name} is a {dog1.age}-year-old {dog1.species}.\")\nprint(Animal.get_count())\n\n# Calling the static method directly on the class\nprint(Animal.is_valid_age(-1))   # False\n\ntry:\n    cat1 = Animal(\"Mittens\", \"Cat\", -2)\nexcept Exception as e:\n    print(f\"Error: {e}\")\n\nBuddy is a 3-year-old Dog.\nTotal animals created: 1\nFalse\nError: Age must be a non-negative integer.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Instance Methods</span>"
+    ]
+  },
+  {
+    "objectID": "materials/03_class_methods.html#exercises",
+    "href": "materials/03_class_methods.html#exercises",
+    "title": "4  Instance Methods",
+    "section": "4.7 Exercises",
+    "text": "4.7 Exercises",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Instance Methods</span>"
+    ]
+  },
+  {
+    "objectID": "materials/03_class_methods.html#summary",
+    "href": "materials/03_class_methods.html#summary",
+    "title": "4  Instance Methods",
+    "section": "4.8 Summary",
+    "text": "4.8 Summary",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Instance Methods</span>"
+    ]
+  },
+  {
+    "objectID": "materials/03_class_methods.html#add-to-references",
+    "href": "materials/03_class_methods.html#add-to-references",
+    "title": "4  Instance Methods",
+    "section": "4.9 Add to references",
+    "text": "4.9 Add to references\nhttps://makeschool.org/mediabook/oa/tutorials/superhero-team-dueler/superhero-objects/#:~:text=Make%20a%20Dog%20Class,a%20simple%20class%20called%20Dog%20.&text=Now%20define%20a%20class%20using,(%22dog%20initialized!%22)",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Instance Methods</span>"
+    ]
+  },
+  {
+    "objectID": "materials/04_class_inheritance.html",
+    "href": "materials/04_class_inheritance.html",
+    "title": "5  Classes Inheritance and Composition",
+    "section": "",
+    "text": "5.1 Introduction\nObject-Oriented Programming allows classes to relate to one another in structured ways.\nTwo of the most important relationships are inheritance and composition. Understanding when and how to use each is essential for writing maintainable Python code using the OOP paradigm.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Classes Inheritance and Composition</span>"
+    ]
+  },
+  {
+    "objectID": "materials/04_class_inheritance.html#inheritance-and-subclasses",
+    "href": "materials/04_class_inheritance.html#inheritance-and-subclasses",
+    "title": "5  Classes Inheritance and Composition",
+    "section": "5.2 Inheritance and Subclasses",
+    "text": "5.2 Inheritance and Subclasses\nInheritance allows a new class (the subclass) to reuse and extend an existing class (the parent or base class). This promotes code reuse and logical organisation.\n\n5.2.1 Basic Inheritance\nLet’s say we define a base class with a move function:\n\nclass Animal:\n    def move(self):\n        print(\"The animal moves\")\n\nWe can then define a dog class which inherits from it, but also adds the extra speak function\n\nclass Dog(Animal):\n    def speak(self):\n        print(\"Woof!\")\ndog1 = Dog()\ndog1.move() \ndog1.speak()\n\nThe animal moves\nWoof!\n\n\nKey ideas:\n\nDog inherits from Animal\nThe subclass automatically gains access to the parent’s methods\nSubclasses can add new behaviour",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Classes Inheritance and Composition</span>"
+    ]
+  },
+  {
+    "objectID": "materials/04_class_inheritance.html#instance-attributes-__init__-and-inheritance",
+    "href": "materials/04_class_inheritance.html#instance-attributes-__init__-and-inheritance",
+    "title": "5  Classes Inheritance and Composition",
+    "section": "5.3 Instance attributes, __init__, and inheritance",
+    "text": "5.3 Instance attributes, __init__, and inheritance\nIn the previous example there are no instance attributes at all. Neither Animal nor Dog defines an __init__ method. No attributes are assigned using self.something = ....\nAs a result, dog1 has no instance-specific data. dog1.__dict__ is empty — there is no stored state\nNow look at the following example:\n\nclass Animal:\n    def __init__(self, name):\n        self.name = name  # instance attribute\n\n    def move(self):\n        print(f\"{self.name} moves\")\n\nWhen a subclass does not define its own__init__, it automatically inherits the parent’s __init__.\nSo the following works:\n\nclass Dog(Animal):\n    def speak(self):\n        print(\"Woof!\")\n\ndog1 = Dog(\"Buddy\")\ndog1.move()    \ndog1.speak()   \n\nBuddy moves\nWoof!\n\n\ndog1 has a name attribute created by Animal.__init__ Dog inherits both the attribute setup and the methods.\nAdding new instance attributes in the subclass If the subclass needs additional attributes, it defines its own __init__ and calls the parent’s initialiser with super().__init__:\n\nclass Dog(Animal):\n    def __init__(self, name, breed):\n        super().__init__(name)  # initialise Animal part\n        self.breed = breed      # new instance attribute\n\n    def speak(self):\n        print(\"Woof!\")\n\nNow:\n\nname comes from Animal\nbreed comes from Dog\ndog1 contains both attributes\n\nKey Points:\n\nInstance attributes exist only when you assign to self\nInheritance gives subclasses access to Parent methods through Parent __init__ (if not overridden)\nsuper() ensures parent attributes are properly initialised\n\n\n\n\n\n\n\nNoteNote: super() in Python 2 vs Python 3\n\n\n\nIn Python 2, calling a parent class’s constructor required passing the current class and instance explicitly: super(Dog, self).__init__(...). In Python 3, this is simplified to super().__init__(...), as Python supplies those arguments automatically.\n\n\n\n\n\n\n\n\nTipForwarding arguments with *args and **kwargs\n\n\n\nIf you want to avoid repeating the parent class’s parameter names in a subclass, you can forward them using *args and **kwargs:\n\n*args collects any extra positional arguments into a tuple (matched by order).\n**kwargs collects any extra keyword arguments into a dictionary (matched by name).\n\nWhile you can do this, it is generally better to be explicit (e.g. super().__init__(name, age)) in simple class hierarchies—it makes your code easier to read, documents what the subclass expects, and catches typos earlier.\n\nclass Animal:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\n    def move(self):\n        print(\"The animal moves\")\n\n    def describe(self):\n        return f\"{self.name} is {self.age} years old.\"\n\n\nclass Dog(Animal):\n    def __init__(self, breed, *args, **kwargs):\n        super().__init__(*args, **kwargs)  # forward remaining arguments to Animal\n        self.breed = breed                 # new instance attribute\n\n    def speak(self):\n        print(\"Woof!\")\n\n\n# Positional arguments captured by *args\ndog1 = Dog(\"Labrador\", \"Buddy\", 3)\n\n# Keyword arguments captured by **kwargs\ndog2 = Dog(breed=\"Collie\", name=\"Moss\", age=5)\n\n# A mix of both\ndog3 = Dog(\"Beagle\", \"Poppy\", age=2)\n\nprint(dog1.describe(), dog1.breed)\nprint(dog2.describe(), dog2.breed)\nprint(dog3.describe(), dog3.breed)\ndog1.speak()\n\nBuddy is 3 years old. Labrador\nMoss is 5 years old. Collie\nPoppy is 2 years old. Beagle\nWoof!",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Classes Inheritance and Composition</span>"
+    ]
+  },
+  {
+    "objectID": "materials/04_class_inheritance.html#overriding-methods",
+    "href": "materials/04_class_inheritance.html#overriding-methods",
+    "title": "5  Classes Inheritance and Composition",
+    "section": "5.4 Overriding Methods",
+    "text": "5.4 Overriding Methods\nA subclass can override a method from its parent class to change or specialise behaviour.\n\nprint(\"calling dog1.move()\")\ndog1.move()\n\nclass Dog(Animal):\n    def __init__(self, breed, *args, **kwargs):\n        super().__init__(*args, **kwargs)  # forward remaining arguments to Animal\n        self.breed = breed  \n    def move(self):\n        print(\"The dog runs swiftly\")\n\ndog1 = Dog(\"Labrador\", \"Buddy\", 3)\n\nprint(\"calling dog1.move() with the overwritten method\")\ndog1.move()\n\ncalling dog1.move()\nThe animal moves\ncalling dog1.move() with the overwritten method\nThe dog runs swiftly\n\n\nNow, calling move() on a Dog object uses the subclass version instead of the parent version.\nOverriding is useful when:\n\nThe subclass needs different behaviour\nThe method name and purpose remain the same",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Classes Inheritance and Composition</span>"
+    ]
+  },
+  {
+    "objectID": "materials/04_class_inheritance.html#multiple-levels-of-inheritance",
+    "href": "materials/04_class_inheritance.html#multiple-levels-of-inheritance",
+    "title": "5  Classes Inheritance and Composition",
+    "section": "5.5 Multiple Levels of Inheritance",
+    "text": "5.5 Multiple Levels of Inheritance\nInheritance can form a hierarchy with multiple levels:\n\nclass Puppy(Dog):\n    def play(self):\n        print(\"The puppy is playing\")\n\nPuppy inherits from Dog.\nDog inherits from Animal.\nPuppy can therefore use methods from both parent classes. This allows complex behaviour to be built gradually from simpler classes.\n\npuppy1 = Puppy(\"Poodle\", \"Coco\", 1)\npuppy1.play() # method defined in Puppy class\npuppy1.move() # method overrided and defined in Dog class\npuppy1.describe() # method defined in Animal class\n\nThe puppy is playing\nThe dog runs swiftly\n\n\n'Coco is 1 years old.'",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Classes Inheritance and Composition</span>"
+    ]
+  },
+  {
+    "objectID": "materials/04_class_inheritance.html#deleting-attributes-methods-and-objects",
+    "href": "materials/04_class_inheritance.html#deleting-attributes-methods-and-objects",
+    "title": "5  Classes Inheritance and Composition",
+    "section": "5.6 Deleting Attributes, Methods, and Objects",
+    "text": "5.6 Deleting Attributes, Methods, and Objects\nPython provides the del keyword to remove attributes, methods, or object references.\nDeleting Attributes del dog1.age Removes the attribute from the object Accessing it afterward raises an error Rarely used outside debugging or special cases\nDeleting Methods Methods usually belong to the class, not the object.\ndel Dog.speak\nImportant notes:\n\nAffects all instances of the class\n\nGenerally discouraged\nMethods should normally be removed by editing the class definition\nYou can also use del to delete a specific object",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Classes Inheritance and Composition</span>"
+    ]
+  },
+  {
+    "objectID": "materials/04_class_inheritance.html#common-inheritance-mistakes",
+    "href": "materials/04_class_inheritance.html#common-inheritance-mistakes",
+    "title": "5  Classes Inheritance and Composition",
+    "section": "5.7 Common Inheritance Mistakes",
+    "text": "5.7 Common Inheritance Mistakes\n1. Using Inheritance Without an “Is-a” Relationship\nInheritance should represent a true is-a relationship.\nCorrect: A Dog is an Animal Incorrect: A Car is an Engine\nIf the relationship is not “is-a”, inheritance is usually the wrong choice.\n2. Creating Deep or Complex Inheritance Trees\nDeep inheritance hierarchies are hard to understand and increase the risk of unintended behaviour They make debugging difficult. Prefer shallow hierarchies with clear responsibilities.\n3. Overriding Methods Incorrectly\nOverridden methods should preserve the original meaning, accept compatible inputs and produce expected outputs. Breaking these assumptions can lead to fragile code.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Classes Inheritance and Composition</span>"
+    ]
+  },
+  {
+    "objectID": "materials/04_class_inheritance.html#composition-an-alternative-to-inheritance",
+    "href": "materials/04_class_inheritance.html#composition-an-alternative-to-inheritance",
+    "title": "5  Classes Inheritance and Composition",
+    "section": "5.8 Composition: An Alternative to Inheritance",
+    "text": "5.8 Composition: An Alternative to Inheritance\nInheritance is not the only way to reuse functionality. Composition is often a better and more flexible choice.\nWhat Is Composition?\nComposition means building a class by including other objects as attributes, rather than inheriting from them.\nInheritance models an ‘is-a relationship’ Composition models a ‘has-a relationship’\nExamples:\n\nA Car has an Engine\nA GameCharacter has a Weapon\nA NeuralNetwork has layers\n\nHow Composition Works Conceptually\nInstead of inheriting behaviour, a class:\n\nStores another object internally\nDelegates work to that object\nCan replace or modify the contained object as needed: e.g. a game character can change equipment without changing its class\n\nThis creates loose coupling between components.\nBenefits of Composition; - Increases flexibility - Avoids rigid class hierarchies - Makes behaviour easier to change or extend - Encourages reusable, independent components",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Classes Inheritance and Composition</span>"
+    ]
+  },
+  {
+    "objectID": "materials/04_class_inheritance.html#inheritance-vs-composition",
+    "href": "materials/04_class_inheritance.html#inheritance-vs-composition",
+    "title": "5  Classes Inheritance and Composition",
+    "section": "5.9 Inheritance vs Composition",
+    "text": "5.9 Inheritance vs Composition\nUse inheritance when:\n\nThere is a clear is-a relationship\nThe subclass is a specialised version of the parent\nShared behaviour makes conceptual sense\n\nUse composition when:\n\nOne object depends on another but is not a subtype\nBehaviour should be interchangeable\nFlexibility and maintainability are priorities\n\nComposition is often better than inheritance",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Classes Inheritance and Composition</span>"
+    ]
+  },
+  {
+    "objectID": "materials/04_class_inheritance.html#summary",
+    "href": "materials/04_class_inheritance.html#summary",
+    "title": "5  Classes Inheritance and Composition",
+    "section": "5.10 Summary",
+    "text": "5.10 Summary\n\nInheritance allows classes to reuse and extend behaviour\nSubclasses can override and specialise methods\nImproper inheritance can lead to fragile designs\nComposition provides a flexible alternative using “has-a” relationships\nUnderstanding both approaches leads to better object-oriented design\nObject-Oriented Programming helps structure programs in a way that is scalable, maintainable, and aligned with real-world relationships.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Classes Inheritance and Composition</span>"
+    ]
+  },
+  {
+    "objectID": "materials/05_OOP_exercise.html",
+    "href": "materials/05_OOP_exercise.html",
+    "title": "6  Create your own Scripts",
+    "section": "",
+    "text": "6.1 Summary\nNow you should already be able to use python to automate simple tasks that you need doing!",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Create your own Scripts</span>"
+    ]
+  },
+  {
+    "objectID": "materials/06_overview_and_game_exercise.html",
+    "href": "materials/06_overview_and_game_exercise.html",
+    "title": "7  Create your own Scripts",
+    "section": "",
+    "text": "7.1 Advantages and Disadvantages of OOP vs Functional Programming\nDo not worry if you do not quite understand many of these points yet - they will become clearer as we actually look at how to define and use a class in python.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Create your own Scripts</span>"
+    ]
+  },
+  {
+    "objectID": "materials/06_overview_and_game_exercise.html#advantages-and-disadvantages-of-oop-vs-functional-programming",
+    "href": "materials/06_overview_and_game_exercise.html#advantages-and-disadvantages-of-oop-vs-functional-programming",
+    "title": "7  Create your own Scripts",
+    "section": "",
+    "text": "Aspect\nOOP Advantages\nOOP Disadvantages\n\n\n\n\nModularity\nEncapsulates data and behavior in classes, making code organized\nCan create complex class hierarchies that are hard to manage\n\n\nReusability\nInheritance and polymorphism allow code reuse\nOveruse of inheritance can make code rigid or confusing\n\n\nReadability\nEasier to understand for programs modelling real-world entities\nSometimes more boilerplate (repeated/redundant) code than functional style\n\n\nState Management\nObjects can maintain state over time\nShared state can cause unintended side effects\n\n\nTesting\nMethods can be tested individually\nMutable state makes some tests harder than pure functions\n\n\nSuitability\nGreat for GUI, games, simulations, and systems with evolving state\nLess suited for purely computational pipelines or data transformations with standard input-output relationships",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Section title",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Create your own Scripts</span>"
+    ]
+  },
+  {
+    "objectID": "versions.html",
+    "href": "versions.html",
+    "title": "Archived Versions",
+    "section": "",
+    "text": "Select a version to view the course materials as they were at that time.\nEach version represents a snapshot of the course materials at a specific point in time. This allows participants to access the exact version of the materials they used during their course, even as the content continues to evolve.\nThe latest version always contains the most up-to-date content and improvements.",
+    "crumbs": [
+      "{{< iconify fa6-brands github size=lg title='CRIT GitHub' >}}",
+      "Appendices",
+      "Archived Versions"
+    ]
+  }
+]
