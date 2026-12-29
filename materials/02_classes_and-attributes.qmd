@@ -5,7 +5,7 @@ title: Classes and Attributes
 ::: {.callout-tip}
 #### Learning Objectives
 
-- Understand what a class is and the syntax
+- Understand what a class is and the syntax to create classes
 - Understand class and instance attributes
 :::
 
@@ -13,35 +13,69 @@ title: Classes and Attributes
 
 A **class** is a blueprint for creating objects. Once a class is defined, you can **instantiate objects** (create instances of that class) like this:
 
-```
-class Dog:
+```{python}
+class Animal:
     pass  # placeholder for now
 
 # Instantiate a Dog object
-my_dog = Dog()
-another_dog = Dog()
+my_dog = Animal()
+my_cat = Animal()
 ```
-`my_dog` and `another_dog` are two separate objects created from the Dog class.
+`my_dog` and `my_cat` are two separate objects created from the Animal class.
+
+:::{.callout-important}
+The convention is to use capital letters ate the start of each word in **PascalCase** for classes. 
+This is the convention and python will not throw errors if you do not, however it is good practice for code legibility.
+
+Remember that the convention for functions was **snake_case**
+:::
 
 ## Instance Attributes (Object-Specific)
 
 Instance attributes belong to a specific object.
 They are usually defined in the __init__ method using self:
 ```
-class Dog:
-    def __init__(self, name, age):
-        self.name = name   # instance attribute
-        self.age = age     # instance attribute
+class Animal:
+    def __init__(self, name, age, species):
+        self.name = name       # instance attribute
+        self.age = age         # instance attribute
+        self.species = species # instance attribute
 
 
-dog1 = Dog("Buddy", 3)
-dog2 = Dog("Max", 5)
+dog1 = Animal("Buddy", 3, "Dog")
+cat1 = Animal("Mittens", 5, "Cat")
 
-print(dog1.name, dog1.age)  # Buddy 3
-print(dog2.name, dog2.age)  # Max 5
+print(dog1.name, dog1.age, dog1.species)  # Buddy 3 Dog
+print(cat1.name, cat1.age, cat1.species)  # Mittens 5 Cat
 ```
 In the same way as you pass variables to a function, when you instantiate a class to create an object of the class you can pass in variables.
 You can also set defaults in the same way.
+
+
+
+::: {.callout-note}
+#### The `__init__` method and `self`
+`__init__` is a special hook in Python, and the code inside `def __init__(self, ...):` runs automatically once when an object of a class is instantiated. Its first parameter (conventionally `self`) always receives the new object being created so you can attach attributes to it.
+
+When you call `Animal("Buddy", 3, "Dog")`, Python automatically passes the new `dog1` object in as self when running the `__init__`. Writing `self.name = name` attaches that value directly to the `name` variable of `dog1`, such that it can then be accessed using `dog1.name`.
+
+As mentioned `self` is not a Python keyword, but is the word conventionally used. It is best to stick to it so your code is understandable by others, however the below would also work:
+```{python}
+class Animal:
+    def __init__(me, name, age):
+        me.name = name
+        me.age = age
+
+dog1 = Animal("Buddy", 3)
+print(dog1.name)  # Buddy
+
+```
+
+However, omitting that first parameter entirely from `__init__` will cause a `TypeError` because Python still tries to pass the new object in.
+
+:::
+
+
 
 ::: {.callout-exercise}
 #### printing class attributes
@@ -57,10 +91,10 @@ You can also use print(MyClass.__dict__) or vars(MyClass) to look at all those o
 ## Modifying Instance Attributes
 
 You can access and modify instance attributes by using the `.` directly on the object:
-```
+```{python}
 dog1.age += 1
 dog1.name = "Buddy Jr."
-print(dog1.name, dog1.age)  # Buddy Jr. 4
+print(dog1.name, dog1.age)
 ```
 
 Each object maintains its own copy of instance attributes, so modifying one object does not affect others.
@@ -129,6 +163,30 @@ Class variables (Dog.species) are shared across all instances
 | Local         | Inside a function/method |
 | Instance      | Specific object          |
 | Class         | Shared by all objects of the same class   |
+
+<!--
+
+Note to add
+class Animal:
+    def __init__(self, name, species):
+        self.name = name
+        self.species = species
+
+    def __str__(self):
+        # Friendly, human-readable output (used by print())
+        return f"{self.name} is a {self.species}"
+
+    def __repr__(self):
+        # Unambiguous developer output (used in REPL/debuggers/lists)
+        return f"Animal(name={self.name!r}, species={self.species!r})"
+
+my_dog = Animal("Rex", "Dog")
+my_cat = Animal("Mittens", "Cat")
+
+print(type(my_dog))  # <class '__main__.Animal'>
+print(my_dog)        # Rex is a Dog        (calls __str__)
+print(repr(my_dog))  # Animal(name='Rex', species='Dog')  (calls __repr__) 
+-->
 
 ## Summary
 
