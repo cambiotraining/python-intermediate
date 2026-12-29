@@ -34,7 +34,8 @@ Remember that the convention for functions was **snake_case**
 
 Instance attributes belong to a specific object.
 They are usually defined in the __init__ method using self:
-```
+
+```{python}
 class Animal:
     def __init__(self, name, age, species):
         self.name = name       # instance attribute
@@ -45,8 +46,8 @@ class Animal:
 dog1 = Animal("Buddy", 3, "Dog")
 cat1 = Animal("Mittens", 5, "Cat")
 
-print(dog1.name, dog1.age, dog1.species)  # Buddy 3 Dog
-print(cat1.name, cat1.age, cat1.species)  # Mittens 5 Cat
+print(dog1.name, dog1.age, dog1.species)
+print(cat1.name, cat1.age, cat1.species)
 ```
 In the same way as you pass variables to a function, when you instantiate a class to create an object of the class you can pass in variables.
 You can also set defaults in the same way.
@@ -103,41 +104,81 @@ Each object maintains its own copy of instance attributes, so modifying one obje
 ## Class Attributes (Shared Across Objects)
 
 Class attributes belong to the class itself and are shared by all objects:
-```
-class Dog:
-    species = "Canine"  # class attribute shared by all instances
+```{python}
+class Animal:
+    kingdom = "Animalia"  # class attribute shared by all instances
 
-    def __init__(self, name):
+    def __init__(self, name, species):
         self.name = name
+        self.species = species
 
-dog1 = Dog("Buddy")
-dog2 = Dog("Max")
+dog1 = Animal("Buddy", "Dog")
+cat1 = Animal("Mittens", "Cat")
 
-print(dog1.species)  # Canine
-print(dog2.species)  # Canine
+print("dog1 kingdom:", dog1.kingdom)
+print("cat1 kingdom:", cat1.kingdom)
 ```
+
 
 ## Modifying Class Attributes
 
 You can modify a class attribute either for the whole class or for a specific instance:
 
 **Change for all objects**
-```
-Dog.species = "Dog"
-print(dog1.species)  # Dog
-print(dog2.species)  # Dog
+
+```{python}
+Animal.kingdom = "Vertebrates"
+print("dog1 kingdom:", dog1.kingdom)
+print("cat1 kingdom:", cat1.kingdom)
 ```
 
 **Override for one instance**
-```
-dog1.species = "Super Dog"
-print(dog1.species)  # Super Dog
-print(dog2.species)  # Dog
+
+```{python}
+cerberus = Animal("Cerberus", "Three-Headed Dog")
+cerberus.kingdom = "Mythical Beast"
+
+print(cerberus.name, cerberus.kingdom)
+print(cat1.name, cat1.kingdom) 
 ```
 
-Note: Assigning to dog1.species creates a new instance attribute on that object, leaving the class attribute unchanged for other instances.
+Assigning to `cerberus.kingdom` creates a new instance attribute on cerberus, leaving the class attribute unchanged for other instances.
 
-## Global and Local Variables
+:::{.callout-warning}
+ If you later change `Animal.kingdom` again, `cerberus` will keep its own `"Mythical Beast"` value while `dog1` and `cat1` pick up the new class value:
+```{python}
+Animal.kingdom = "mammalia"
+print(cerberus.name, cerberus.kingdom)  # Mythical Beast (shadowed by its instance attribute)
+print(dog1.name, dog1.kingdom)
+print(cat1.name, cat1.kingdom)
+
+```
+
+As those that you have changed which now have instance attibutes with the nameare left out, this can cause errors down the line.
+:::
+
+:::{.callout-note}
+In practice, class attributes are used less often than instance attributes with default values. They are best reserved for constants or metadata that are truly shared by every object of the class (like `kingdom = "Animalia"`) and might need to change across the whole class. 
+
+If a value might differ between instances, but most are the same, you can define it as an instance attribute inside `__init__` , but with a default value:
+```{python}
+class Animal:
+    def __init__(self, name, species, kingdom="Animalia"):
+        self.name = name
+        self.species = species
+        self.kingdom = kingdom
+
+dog1 = Animal("Buddy", "Dog")                             # uses the default "Animalia"
+cerberus = Animal("Cerberus", "Three-Headed Dog", "Mythical Beast")  # overrides the default
+
+print(dog1.name, dog1.kingdom)      # Animalia
+print(dog1.kingdom, cerberus.kingdom)  # Mythical Beast
+
+```
+
+:::
+
+## Recap: Global and Local Variables
 
 Global variables are defined outside functions or classes and can be accessed anywhere:
 ```
@@ -145,12 +186,20 @@ count = 0  # global variable
 ```
 
 Local variables exist only inside a function or method:
-```
+```{python}
 def example():
     x = 10  # local variable
     print(x)
 
 example()
+```
+
+The following would throw an error:
+```{python}
+try:
+    print(x)
+except Exception as e:
+    print(f"Error message: {e}")
 ```
 
 **Remember:**
@@ -164,9 +213,69 @@ Class variables (Dog.species) are shared across all instances
 | Instance      | Specific object          |
 | Class         | Shared by all objects of the same class   |
 
-<!--
 
-Note to add
+We will think more about variable scope in the later sections.
+
+Here is the section updated to British English, keeping it as close to your original text as possible:
+
+
+Here is the updated first section with `help(Animal.__init__)` kept right underneath `help(Animal)` in the code block and bullet list (British English throughout):
+
+```markdown
+## Extra: Inspecting Classes with `dir()` and `help()`
+
+You can inspect what attributes and methods a class or object already has using `dir()`. 
+Every Python class comes with built-in special ("dunder") methods—including `__init__`, `__str__`, and `__repr__`. 
+
+*(Note: any methods defined on the class will also appear in this list, though we haven't covered writing your own methods yet.)*
+
+You will also have seen docstring comments using the triple quotes `"""` used when writing functions.
+These can be used with classes as well, and are returned using the `help()` function.
+
+
+```{python}
+class Animal:
+    """Represents an animal with a name, species, and kingdom."""
+
+    def __init__(self, name, species, kingdom="Animalia"):
+        """Initialise a new Animal instance."""
+        self.name = name
+        self.species = species
+        self.kingdom = kingdom
+
+print("`Animal` Class methods and attributes:")
+print(dir(Animal))
+
+dog1 = Animal('Buddy', 'Dog')
+print("`dog1` methods and attributes:")
+print(dir(dog1))
+
+print("help on the `Animal` Class")
+help(Animal)
+
+print("help on just the `Animal` `__init__` method")
+help(Animal.__init__)
+
+```
+
+Here is what each line shows you:
+
+* **`print(dir(Animal))`**: Lists the built-in dunder attributes and methods belonging to the `Animal` **class** itself (such as `'__init__'`, `'__repr__'`, and `'__str__'`). It does *not* include instance attributes like `'name'` or `'species'`, because those only get created when an object is instantiated.
+
+* **`print(dir(dog1))`**: Lists everything from the `Animal` class **plus** the instance attributes attached directly to `dog1`—so you will now see `'name'`, `'species'`, and `'kingdom'` at the end of the list.
+
+* **`help(Animal)`**: Displays the class **docstring** (the `"""..."""` text directly under `class Animal:`), along with the docstring and signature for `__init__`.
+
+* **`help(Animal.__init__)`**: Displays just the docstring and signature for `__init__`, which is a quick way to check the constructor's arguments and default values.
+
+## Commenting Your Instantiated Objects: `__str__` and `__repr__`
+
+The `__str__` and `__repr__` special methods can be useful in commenting and enabling easy checking of instantiated objects:
+
+* **`__str__`** returns a **friendly, human-readable** string (used by `print()` and `str()`).
+* **`__repr__`** returns an **unambiguous, developer-focused** string (used in the REPL/debuggers/lists).
+
+```{python}
 class Animal:
     def __init__(self, name, species):
         self.name = name
@@ -180,14 +289,28 @@ class Animal:
         # Unambiguous developer output (used in REPL/debuggers/lists)
         return f"Animal(name={self.name!r}, species={self.species!r})"
 
+
 my_dog = Animal("Rex", "Dog")
 my_cat = Animal("Mittens", "Cat")
 
-print(type(my_dog))  # <class '__main__.Animal'>
-print(my_dog)        # Rex is a Dog        (calls __str__)
-print(repr(my_dog))  # Animal(name='Rex', species='Dog')  (calls __repr__) 
--->
+print(type(my_dog))          # <class '__main__.Animal'>
+print(my_dog)                # Rex is a Dog                        (calls __str__)
+print(repr(my_dog))          # Animal(name='Rex', species='Dog')   (calls __repr__)
+print([my_dog, my_cat])      # [Animal(name='Rex', species='Dog'), Animal(name='Mittens', species='Cat')] (calls __repr__)
+
+```
+
+
+## Exercises
+
+
+::: {.callout-note}
+If you only define one of these, define `__repr__`. When `__str__` is missing, Python automatically falls back to `__repr__` whenever you call `print()`. Also notice the `!r` in the f-string—it formats the values using `repr()`, automatically adding quotes around strings like `'Rex'`.
+:::
+
+
 
 ## Summary
 
-You can straight away see the benefits of OOP in having many objects of a class with different attributes
+Classes are templates for objects defined using the `class` key word in python. Instances of the class are created by calling the class name, which automatically runs the `__init__` method in the definition to add the desired attributes to the object, in addition to any class attributes shared by all objects which use the same `class` template.
+

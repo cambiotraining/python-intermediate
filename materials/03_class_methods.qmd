@@ -263,6 +263,11 @@ Conceptual examples:
 - A method that validates input values before creating an object
 - A mathematical helper related to a class’s purpose
 
+<!-- 
+Note to add a section about the local and global variables - and how class methods can use and modify instance and class variables - and the scope
+--> 
+
+
 ## Summary
 
 ## Add to references 
